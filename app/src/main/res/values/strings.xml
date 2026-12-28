@@ -1,4 +1,10 @@
 <resources>
     <string name="app_name">Activities</string>
     <string name="title_send">Отправить</string>
+    <string name="btnApply_Caption">Применить</string>
+    <string name="edAge_Caption">Возраст</string>
+    <string name="edLastName_Caption">Фамилия</string>
+    <string name="edName_Caption">Имя</string>
+    <string name="Make_Photo">Сделать фото</string>
+    <string name="Select_Photo">Выбрать фото</string>
 </resources>
